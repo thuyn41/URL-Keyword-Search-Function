@@ -15,5 +15,16 @@ The program is coded in C++ with terminal commands for testing saved into makefi
 - Professor Miyo Thida (main structure)
 - Tim Huynh (functions)
 
-<img width="1270" height="653" alt="image" src="https://github.com/user-attachments/assets/9c405ef0-e287-4f1b-8b0b-8343f3d2d6a5" />
+# Reflection
+Looking back on this project, I would consider going back in the future and code everything myself, template and all. For most CS course projects, students are given a template to work off. I believe that I should also gather experience in creating the structure of the program in addition to its function's workings. 
+
+# Next steps
+- I can work on expanding its features by adding a sorting algorithm or compound filtering by including the use of parentheses during user input.
+- I could also try to make another program that takes real world URLs and its strings, so that I can pair it with this one to essentially make a web search engine.
+
+# Images
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/9c405ef0-e287-4f1b-8b0b-8343f3d2d6a5" />
 This is an image of me building the program
+
+# Conclusion
+Thank you everyone who made it here. This project is mainly for me to understand how to use maps and sets, as well as getting used to the C++ language. I hope to create more complex and useful programs in the future.
